@@ -24,6 +24,8 @@ Creating a minimal reproducer may seem like additional effort, but it is a neces
 
 * Please specify the Node version that you are using in your issue report. You can get this with `node -v`.
 
+* Please specify the operating system you are using. 
+
 * Create a new GitHub repository for the reproducer and clone it to your machine.
 
 * Put the following in the `.gitignore` file:
