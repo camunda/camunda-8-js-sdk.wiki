@@ -63,3 +63,9 @@ When you have a minimal implementation that demonstrates your issue:
 * Add any configuration instructions needed to the `README.md` file, along with the command to run it.
 
 * Commit the code and push to GitHub.
+
+## Examples
+
+* Here is a very simple reproducer example: [https://github.com/jwulf/repro-153](https://github.com/jwulf/repro-153).
+
+The [C8 SDK Demo](https://github.com/camunda-community-hub/c8-sdk-demo) is a minimal example that includes several steps and a BPMN process. It is not a reproducer for an issue, but it demonstrates how to build a simple project that involves connecting to Camunda 8.
