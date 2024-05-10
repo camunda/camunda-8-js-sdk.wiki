@@ -16,6 +16,8 @@ If you end up with a minimal reproducer that demonstrates the issue, then we hav
 
 Think of the minimal reproducer as a precisely specified description of the issue in code.
 
+Creating a minimal reproducer may seem like additional effort, but it is a necessary step in solving the issue.
+
 ## How to create a minimal reproducer
 
 * You will need an appropriate development environment, with Node.js installed. 
