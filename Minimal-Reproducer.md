@@ -48,4 +48,14 @@ npm i -g typescript && tsc --init
 npm i @camunda8/sdk
 ```
 
-* 
+* Now create an `index.ts` (or `index.js` if you are using JavaScript) and write the code needed to demonstrate the issue you are reporting.
+
+* Create the smallest possible BPMN model needed to demonstrates your issue.
+
+* You can run your minimal reproducer with `node index.js` if it is JavaScript, or with `npx ts-node index.ts` if it is a TypeScript project.
+
+When you have a minimal implementation that demonstrates your issue:
+
+* Add any configuration instructions needed to the `README.md` file, along with the command to run it.
+
+* Commit the code and push to GitHub.
